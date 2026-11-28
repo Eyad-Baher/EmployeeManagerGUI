@@ -21,7 +21,7 @@ public class OptionEmployeeScreen extends javax.swing.JFrame {
      */
     public OptionEmployeeScreen() {
         initComponents();
-        
+        getContentPane().setBackground(new java.awt.Color(207, 216, 255));
     }
 
     /**
@@ -45,29 +45,29 @@ public class OptionEmployeeScreen extends javax.swing.JFrame {
         setBackground(new java.awt.Color(51, 51, 0));
 
         welcomeLabel.setBackground(new java.awt.Color(255, 0, 153));
-        welcomeLabel.setFont(new java.awt.Font("Serif", 1, 24)); // NOI18N
-        welcomeLabel.setForeground(new java.awt.Color(0, 0, 204));
+        welcomeLabel.setFont(new java.awt.Font("SansSerif", 1, 28)); // NOI18N
+        welcomeLabel.setForeground(new java.awt.Color(15, 26, 51));
         welcomeLabel.setText("Welcome to Employee Management System!");
 
         chooseLabel.setBackground(new java.awt.Color(255, 0, 153));
-        chooseLabel.setFont(new java.awt.Font("Arial", 1, 18)); // NOI18N
-        chooseLabel.setForeground(new java.awt.Color(241, 20, 36));
+        chooseLabel.setFont(new java.awt.Font("Candara", 1, 18)); // NOI18N
+        chooseLabel.setForeground(new java.awt.Color(15, 26, 51));
         chooseLabel.setText("choose one of the below options:");
 
-        addButton.setBackground(new java.awt.Color(102, 255, 204));
-        addButton.setFont(new java.awt.Font("Segoe UI Semibold", 3, 14)); // NOI18N
-        addButton.setForeground(new java.awt.Color(0, 0, 153));
+        addButton.setBackground(new java.awt.Color(15, 26, 51));
+        addButton.setFont(new java.awt.Font("Segoe UI Semibold", 1, 18)); // NOI18N
+        addButton.setForeground(new java.awt.Color(255, 255, 255));
         addButton.setText("Add Employee");
         addButton.addActionListener(this::addButtonActionPerformed);
 
-        viewButton.setBackground(new java.awt.Color(102, 255, 204));
-        viewButton.setFont(new java.awt.Font("Segoe UI Semibold", 3, 14)); // NOI18N
-        viewButton.setForeground(new java.awt.Color(0, 0, 153));
+        viewButton.setBackground(new java.awt.Color(15, 26, 51));
+        viewButton.setFont(new java.awt.Font("Segoe UI Semibold", 1, 18)); // NOI18N
+        viewButton.setForeground(new java.awt.Color(255, 255, 255));
         viewButton.setText("View Employees");
         viewButton.addActionListener(this::viewButtonActionPerformed);
 
-        backButton.setBackground(new java.awt.Color(255, 0, 0));
-        backButton.setFont(new java.awt.Font("Segoe UI Semibold", 1, 18)); // NOI18N
+        backButton.setFont(new java.awt.Font("Segoe UI Semibold", 1, 12)); // NOI18N
+        backButton.setForeground(new java.awt.Color(27, 42, 92));
         backButton.setText("<= Back");
         backButton.addActionListener(this::backButtonActionPerformed);
 
@@ -76,50 +76,54 @@ public class OptionEmployeeScreen extends javax.swing.JFrame {
         layout.setHorizontalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
-                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addGroup(layout.createSequentialGroup()
-                        .addGap(29, 29, 29)
-                        .addComponent(addPhoto, javax.swing.GroupLayout.PREFERRED_SIZE, 170, javax.swing.GroupLayout.PREFERRED_SIZE))
-                    .addGroup(layout.createSequentialGroup()
-                        .addGap(14, 14, 14)
-                        .addComponent(addButton, javax.swing.GroupLayout.PREFERRED_SIZE, 170, javax.swing.GroupLayout.PREFERRED_SIZE)))
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 294, Short.MAX_VALUE)
-                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addComponent(viewPhoto, javax.swing.GroupLayout.PREFERRED_SIZE, 170, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(viewButton))
+                .addGap(29, 29, 29)
+                .addComponent(addPhoto, javax.swing.GroupLayout.PREFERRED_SIZE, 170, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 443, Short.MAX_VALUE)
+                .addComponent(viewPhoto, javax.swing.GroupLayout.PREFERRED_SIZE, 170, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addGap(37, 37, 37))
             .addGroup(layout.createSequentialGroup()
-                .addGap(201, 201, 201)
-                .addComponent(chooseLabel)
+                .addGap(153, 153, 153)
+                .addComponent(addButton)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                .addComponent(viewButton, javax.swing.GroupLayout.PREFERRED_SIZE, 164, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(152, 152, 152))
+            .addGroup(layout.createSequentialGroup()
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(14, 14, 14)
+                        .addComponent(backButton)
+                        .addGap(45, 45, 45)
+                        .addComponent(welcomeLabel))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(289, 289, 289)
+                        .addComponent(chooseLabel)))
                 .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
-            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
-                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                .addComponent(backButton, javax.swing.GroupLayout.PREFERRED_SIZE, 107, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addGap(18, 18, 18)
-                .addComponent(welcomeLabel)
-                .addGap(112, 112, 112))
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(layout.createSequentialGroup()
-                .addGap(12, 12, 12)
-                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addComponent(welcomeLabel)
-                    .addComponent(backButton, javax.swing.GroupLayout.PREFERRED_SIZE, 49, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addComponent(chooseLabel)
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addGroup(layout.createSequentialGroup()
+                        .addGap(12, 12, 12)
+                        .addComponent(backButton)
+                        .addGap(32, 32, 32))
+                    .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
+                        .addContainerGap()
+                        .addComponent(welcomeLabel)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)))
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(layout.createSequentialGroup()
+                        .addComponent(chooseLabel)
                         .addGap(84, 84, 84)
                         .addComponent(viewPhoto, javax.swing.GroupLayout.PREFERRED_SIZE, 149, javax.swing.GroupLayout.PREFERRED_SIZE))
                     .addGroup(layout.createSequentialGroup()
-                        .addGap(78, 78, 78)
+                        .addGap(100, 100, 100)
                         .addComponent(addPhoto, javax.swing.GroupLayout.PREFERRED_SIZE, 149, javax.swing.GroupLayout.PREFERRED_SIZE)))
                 .addGap(18, 18, 18)
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addComponent(viewButton)
                     .addComponent(addButton))
-                .addContainerGap(152, Short.MAX_VALUE))
+                .addContainerGap(147, Short.MAX_VALUE))
         );
 
         pack();

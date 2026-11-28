@@ -29,6 +29,7 @@ public class ViewEmployeesScreen extends javax.swing.JFrame {
 
     public ViewEmployeesScreen() {
         initComponents();
+        getContentPane().setBackground(new java.awt.Color(207, 216, 255));
         employeesTable.setDefaultEditor(Object.class, null);
         employeesTable.setSelectionMode(javax.swing.ListSelectionModel.SINGLE_SELECTION);
 
@@ -134,14 +135,16 @@ public class ViewEmployeesScreen extends javax.swing.JFrame {
             employeesTable.getColumnModel().getColumn(9).setMaxWidth(140);
         }
 
-        viewEmployeesLabel.setFont(new java.awt.Font("Serif", 3, 24)); // NOI18N
+        viewEmployeesLabel.setFont(new java.awt.Font("SansSerif", 1, 28)); // NOI18N
         viewEmployeesLabel.setText("Employee Viewer ");
 
+        SearchIDLabel.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
         SearchIDLabel.setText("Search for Employee by ID:");
 
         SearchIDField.addActionListener(this::SearchIDFieldActionPerformed);
 
-        showAllButton.setBackground(new java.awt.Color(51, 102, 255));
+        showAllButton.setBackground(new java.awt.Color(15, 26, 51));
+        showAllButton.setForeground(new java.awt.Color(255, 255, 255));
         showAllButton.setText("Show all");
         showAllButton.addActionListener(this::showAllButtonActionPerformed);
 
@@ -149,18 +152,16 @@ public class ViewEmployeesScreen extends javax.swing.JFrame {
         refreshButton.setText("Refresh");
         refreshButton.addActionListener(this::refreshButtonActionPerformed);
 
-        backButton.setBackground(new java.awt.Color(204, 0, 0));
         backButton.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        backButton.setForeground(new java.awt.Color(15, 26, 51));
         backButton.setText("<= Back");
         backButton.addActionListener(this::backButtonActionPerformed);
 
-        editButton.setBackground(new java.awt.Color(51, 153, 255));
-        editButton.setFont(new java.awt.Font("Segoe UI", 3, 14)); // NOI18N
+        editButton.setBackground(new java.awt.Color(15, 26, 51));
+        editButton.setForeground(new java.awt.Color(255, 255, 255));
         editButton.setText("Edit");
         editButton.addActionListener(this::editButtonActionPerformed);
 
-        deleteButton.setBackground(new java.awt.Color(204, 0, 0));
-        deleteButton.setFont(new java.awt.Font("Segoe UI", 3, 14)); // NOI18N
         deleteButton.setText("Delete");
         deleteButton.addActionListener(this::deleteButtonActionPerformed);
 
@@ -168,19 +169,19 @@ public class ViewEmployeesScreen extends javax.swing.JFrame {
         getContentPane().setLayout(layout);
         layout.setHorizontalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(layout.createSequentialGroup()
+            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
                 .addContainerGap()
+                .addComponent(jScrollPane2))
+            .addGroup(layout.createSequentialGroup()
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addComponent(jScrollPane2)
                     .addGroup(layout.createSequentialGroup()
+                        .addContainerGap()
                         .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                            .addComponent(backButton)
                             .addGroup(layout.createSequentialGroup()
-                                .addComponent(backButton, javax.swing.GroupLayout.PREFERRED_SIZE, 93, javax.swing.GroupLayout.PREFERRED_SIZE)
-                                .addGap(250, 250, 250)
-                                .addComponent(viewEmployeesLabel, javax.swing.GroupLayout.PREFERRED_SIZE, 226, javax.swing.GroupLayout.PREFERRED_SIZE))
-                            .addGroup(layout.createSequentialGroup()
-                                .addComponent(SearchIDLabel, javax.swing.GroupLayout.PREFERRED_SIZE, 155, javax.swing.GroupLayout.PREFERRED_SIZE)
-                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                                .addGap(102, 102, 102)
+                                .addComponent(SearchIDLabel)
+                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
                                 .addComponent(SearchIDField, javax.swing.GroupLayout.PREFERRED_SIZE, 241, javax.swing.GroupLayout.PREFERRED_SIZE)
                                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                                 .addComponent(showAllButton)
@@ -189,29 +190,30 @@ public class ViewEmployeesScreen extends javax.swing.JFrame {
                                 .addGap(71, 71, 71)
                                 .addComponent(editButton, javax.swing.GroupLayout.PREFERRED_SIZE, 84, javax.swing.GroupLayout.PREFERRED_SIZE)
                                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                                .addComponent(deleteButton, javax.swing.GroupLayout.PREFERRED_SIZE, 81, javax.swing.GroupLayout.PREFERRED_SIZE)))
-                        .addGap(0, 240, Short.MAX_VALUE)))
-                .addContainerGap())
+                                .addComponent(deleteButton, javax.swing.GroupLayout.PREFERRED_SIZE, 80, javax.swing.GroupLayout.PREFERRED_SIZE))))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(395, 395, 395)
+                        .addComponent(viewEmployeesLabel)))
+                .addContainerGap(110, Short.MAX_VALUE))
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
-                .addGap(19, 19, 19)
+                .addContainerGap()
+                .addComponent(backButton)
+                .addGap(25, 25, 25)
+                .addComponent(viewEmployeesLabel)
+                .addGap(33, 33, 33)
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(backButton, javax.swing.GroupLayout.DEFAULT_SIZE, 46, Short.MAX_VALUE)
-                    .addComponent(viewEmployeesLabel))
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
-                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addComponent(deleteButton, javax.swing.GroupLayout.PREFERRED_SIZE, 33, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                        .addComponent(SearchIDLabel)
-                        .addComponent(SearchIDField, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addComponent(showAllButton)
-                        .addComponent(editButton, javax.swing.GroupLayout.PREFERRED_SIZE, 34, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addComponent(refreshButton, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)))
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
-                .addComponent(jScrollPane2, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addGap(12, 12, 12))
+                    .addComponent(SearchIDLabel)
+                    .addComponent(SearchIDField, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(showAllButton)
+                    .addComponent(refreshButton, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                    .addComponent(editButton)
+                    .addComponent(deleteButton))
+                .addGap(24, 24, 24)
+                .addComponent(jScrollPane2, javax.swing.GroupLayout.PREFERRED_SIZE, 359, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(37, 37, 37))
         );
 
         pack();
