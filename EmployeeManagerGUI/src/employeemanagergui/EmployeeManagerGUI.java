@@ -25,8 +25,8 @@ public class EmployeeManagerGUI {
         DepartmentFileHandling.readFile();
         EmployeeFileHandler.loadFile();   // 1st: fill the list from EmployeeDetails.csv
         AdminFileHandler.loadFile();
-        java.awt.EventQueue.invokeLater(() -> new LoginScreen().setVisible(true));
-        //java.awt.EventQueue.invokeLater(() -> new HomeScreen().setVisible(true));
+        //java.awt.EventQueue.invokeLater(() -> new LoginScreen().setVisible(true));
+        java.awt.EventQueue.invokeLater(() -> new HomeScreen().setVisible(true));
 
     }
 

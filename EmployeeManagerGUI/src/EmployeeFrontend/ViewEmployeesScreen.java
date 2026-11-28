@@ -139,7 +139,7 @@ public class ViewEmployeesScreen extends javax.swing.JFrame {
         viewEmployeesLabel.setText("Employee Viewer ");
 
         SearchIDLabel.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
-        SearchIDLabel.setText("Search for Employee by ID:");
+        SearchIDLabel.setText("Search for Employee:");
 
         SearchIDField.setBorder(null);
         SearchIDField.addActionListener(this::SearchIDFieldActionPerformed);
@@ -153,7 +153,6 @@ public class ViewEmployeesScreen extends javax.swing.JFrame {
         refreshButton.setText("Refresh");
         refreshButton.addActionListener(this::refreshButtonActionPerformed);
 
-        backButton.setFont(new java.awt.Font("Segoe UI", 0, 12)); // NOI18N
         backButton.setForeground(new java.awt.Color(15, 26, 51));
         backButton.setText("<= Back");
         backButton.setBorder(null);
@@ -237,7 +236,8 @@ public class ViewEmployeesScreen extends javax.swing.JFrame {
     }
 
     sorter.setRowFilter(
-            javax.swing.RowFilter.regexFilter("(?i)" + java.util.regex.Pattern.quote(text),0));
+            javax.swing.RowFilter.regexFilter("(?i)" + java.util.regex.Pattern.quote(text)));
+
 
     if (employeesTable.getRowCount() == 0) {
         JOptionPane.showMessageDialog(this, "No employee matches \"" + text + "\"",

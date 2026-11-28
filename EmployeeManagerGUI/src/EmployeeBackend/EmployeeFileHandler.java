@@ -71,7 +71,6 @@ public class EmployeeFileHandler {
         
         Department empDep = DepartmentManager.getDepartmentById(empDepID);
         if (empDep == null) {
-            // id not found (e.g. departments not loaded yet or ids changed): fall back to the name
             empDep = DepartmentManager.getDepartmentByName(empDepName);
         }
         
