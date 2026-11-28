@@ -163,7 +163,7 @@ public class ModifyEmployeeScreen extends javax.swing.JDialog {
         departementLabelmodify.setText("Department Name:");
 
         comboBoxDeppartementmodify.setFont(new java.awt.Font("Arial", 0, 18)); // NOI18N
-        comboBoxDeppartementmodify.setForeground(new java.awt.Color(0, 204, 204));
+        comboBoxDeppartementmodify.setForeground(new java.awt.Color(15, 26, 51));
         comboBoxDeppartementmodify.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "IT", "Human Resources", "Finance", "Marketing", "Sales" }));
         comboBoxDeppartementmodify.addActionListener(this::comboBoxDeppartementmodifyActionPerformed);
         comboBoxDeppartementmodify.addKeyListener(new java.awt.event.KeyAdapter() {
@@ -189,7 +189,7 @@ public class ModifyEmployeeScreen extends javax.swing.JDialog {
         employeeTypeLabelmodify.setText("Employee Type:");
 
         employeeTypeComboBoxmodify.setFont(new java.awt.Font("Arial", 0, 18)); // NOI18N
-        employeeTypeComboBoxmodify.setForeground(new java.awt.Color(0, 204, 204));
+        employeeTypeComboBoxmodify.setForeground(new java.awt.Color(15, 26, 51));
         employeeTypeComboBoxmodify.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Full-Time", "Part-Time" }));
         employeeTypeComboBoxmodify.addActionListener(this::employeeTypeComboBoxmodifyActionPerformed);
 

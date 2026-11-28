@@ -149,7 +149,7 @@ public class AddEmployeeScreen extends javax.swing.JFrame {
         employeeTypeLabel.setText("Employee Type:");
 
         employeeTypeComboBox.setFont(new java.awt.Font("Arial", 0, 18)); // NOI18N
-        employeeTypeComboBox.setForeground(new java.awt.Color(0, 204, 204));
+        employeeTypeComboBox.setForeground(new java.awt.Color(15, 26, 51));
         employeeTypeComboBox.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Full-Time", "Part-Time" }));
         employeeTypeComboBox.addActionListener(this::employeeTypeComboBoxActionPerformed);
 
@@ -257,8 +257,7 @@ public class AddEmployeeScreen extends javax.swing.JFrame {
                                         .addGap(38, 38, 38))
                                     .addGroup(layout.createSequentialGroup()
                                         .addGap(51, 51, 51)
-                                        .addComponent(CreateButton1, javax.swing.GroupLayout.PREFERRED_SIZE, 138, javax.swing.GroupLayout.PREFERRED_SIZE)
-                                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)))
+                                        .addComponent(CreateButton1, javax.swing.GroupLayout.PREFERRED_SIZE, 138, javax.swing.GroupLayout.PREFERRED_SIZE)))
                                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                                     .addGroup(layout.createSequentialGroup()
                                         .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
