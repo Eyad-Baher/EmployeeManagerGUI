@@ -89,7 +89,7 @@ public class DepartmentManager {
             int found = 0;
             for (Employee e : EmployeeManager.getEmployees())
             {
-                if (target.getName().equalsIgnoreCase(e.getDepartment().getName()))
+                if (e.getDepartment() != null && e.getDepartment().getName() != null && target.getName().equalsIgnoreCase(e.getDepartment().getName()))
                 {
                     found = 1;
                     break;
@@ -109,7 +109,7 @@ public class DepartmentManager {
         ArrayList<Employee> depEmps = new ArrayList();
         for(Employee e: EmployeeManager.getEmployees())
         {
-            if(dep.getName().trim().equalsIgnoreCase(e.getDepartment().getName().trim()))
+            if(e.getDepartment() != null && e.getDepartment().getName() != null && dep.getName().trim().equalsIgnoreCase(e.getDepartment().getName().trim()))
                 depEmps.add(e);
         }
         return depEmps;

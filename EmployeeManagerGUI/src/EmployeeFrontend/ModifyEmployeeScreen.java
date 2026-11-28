@@ -40,7 +40,7 @@ public class ModifyEmployeeScreen extends javax.swing.JDialog {
         super(parent, modal);
         this.emp = emp;
         initComponents();
-
+        getContentPane().setBackground(new java.awt.Color(207, 216, 255));
         comboBoxDeppartementmodify.removeAllItems();
         for (Department d : DepartmentManager.getDepList()) {
             comboBoxDeppartementmodify.addItem(d.getName());
@@ -123,43 +123,43 @@ public class ModifyEmployeeScreen extends javax.swing.JDialog {
 
         setDefaultCloseOperation(javax.swing.WindowConstants.DISPOSE_ON_CLOSE);
 
-        modifyLabel.setFont(new java.awt.Font("Serif", 1, 24)); // NOI18N
-        modifyLabel.setForeground(new java.awt.Color(102, 102, 0));
+        modifyLabel.setFont(new java.awt.Font("SansSerif", 1, 24)); // NOI18N
+        modifyLabel.setForeground(new java.awt.Color(15, 26, 51));
         modifyLabel.setText("Modify Employee with desired details");
 
-        enterIDLabelmodify.setFont(new java.awt.Font("Arial", 2, 18)); // NOI18N
-        enterIDLabelmodify.setForeground(new java.awt.Color(255, 51, 255));
+        enterIDLabelmodify.setFont(new java.awt.Font("Arial", 0, 16)); // NOI18N
+        enterIDLabelmodify.setForeground(new java.awt.Color(15, 26, 51));
         enterIDLabelmodify.setText("Employee ID (can't be modified):");
 
-        idAutomaticGeneratedfieldmodify.setFont(new java.awt.Font("Arial", 0, 18)); // NOI18N
-        idAutomaticGeneratedfieldmodify.setForeground(new java.awt.Color(0, 102, 102));
+        idAutomaticGeneratedfieldmodify.setFont(new java.awt.Font("Arial", 0, 16)); // NOI18N
+        idAutomaticGeneratedfieldmodify.setForeground(new java.awt.Color(15, 26, 51));
 
-        fistNameLabelmodify.setFont(new java.awt.Font("Arial", 2, 18)); // NOI18N
-        fistNameLabelmodify.setForeground(new java.awt.Color(255, 51, 255));
+        fistNameLabelmodify.setFont(new java.awt.Font("Arial", 0, 16)); // NOI18N
+        fistNameLabelmodify.setForeground(new java.awt.Color(15, 26, 51));
         fistNameLabelmodify.setText("First Name:");
 
         firstNameFieldmodify.setFont(new java.awt.Font("Arial", 0, 18)); // NOI18N
-        firstNameFieldmodify.setForeground(new java.awt.Color(0, 255, 204));
+        firstNameFieldmodify.setForeground(new java.awt.Color(15, 26, 51));
         firstNameFieldmodify.addActionListener(this::firstNameFieldmodifyActionPerformed);
 
-        LastNameLabelmodify.setFont(new java.awt.Font("Arial", 2, 18)); // NOI18N
-        LastNameLabelmodify.setForeground(new java.awt.Color(255, 51, 255));
+        LastNameLabelmodify.setFont(new java.awt.Font("Arial", 0, 16)); // NOI18N
+        LastNameLabelmodify.setForeground(new java.awt.Color(15, 26, 51));
         LastNameLabelmodify.setText("Last Name:");
 
         lastNameFieldmodify.setFont(new java.awt.Font("Arial", 0, 18)); // NOI18N
-        lastNameFieldmodify.setForeground(new java.awt.Color(0, 255, 204));
+        lastNameFieldmodify.setForeground(new java.awt.Color(15, 26, 51));
         lastNameFieldmodify.addActionListener(this::lastNameFieldmodifyActionPerformed);
 
-        ageLabelmodify.setFont(new java.awt.Font("Arial", 2, 18)); // NOI18N
-        ageLabelmodify.setForeground(new java.awt.Color(255, 51, 255));
+        ageLabelmodify.setFont(new java.awt.Font("Arial", 0, 16)); // NOI18N
+        ageLabelmodify.setForeground(new java.awt.Color(15, 26, 51));
         ageLabelmodify.setText("Age:");
 
         ageFieldmodify.setFont(new java.awt.Font("Arial", 0, 18)); // NOI18N
-        ageFieldmodify.setForeground(new java.awt.Color(0, 204, 204));
+        ageFieldmodify.setForeground(new java.awt.Color(15, 26, 51));
         ageFieldmodify.addActionListener(this::ageFieldmodifyActionPerformed);
 
-        departementLabelmodify.setFont(new java.awt.Font("Arial", 2, 18)); // NOI18N
-        departementLabelmodify.setForeground(new java.awt.Color(255, 51, 255));
+        departementLabelmodify.setFont(new java.awt.Font("Arial", 0, 16)); // NOI18N
+        departementLabelmodify.setForeground(new java.awt.Color(15, 26, 51));
         departementLabelmodify.setText("Department Name:");
 
         comboBoxDeppartementmodify.setFont(new java.awt.Font("Arial", 0, 18)); // NOI18N
@@ -172,20 +172,20 @@ public class ModifyEmployeeScreen extends javax.swing.JDialog {
             }
         });
 
-        departementIDLabelmodify.setFont(new java.awt.Font("Arial", 2, 18)); // NOI18N
-        departementIDLabelmodify.setForeground(new java.awt.Color(255, 51, 255));
+        departementIDLabelmodify.setFont(new java.awt.Font("Arial", 0, 16)); // NOI18N
+        departementIDLabelmodify.setForeground(new java.awt.Color(15, 26, 51));
         departementIDLabelmodify.setText("Department ID:");
 
-        positionLabelmodify.setFont(new java.awt.Font("Arial", 2, 18)); // NOI18N
-        positionLabelmodify.setForeground(new java.awt.Color(255, 51, 255));
+        positionLabelmodify.setFont(new java.awt.Font("Arial", 0, 16)); // NOI18N
+        positionLabelmodify.setForeground(new java.awt.Color(15, 26, 51));
         positionLabelmodify.setText("Position:");
 
         positionFieldmodify.setFont(new java.awt.Font("Arial", 0, 18)); // NOI18N
-        positionFieldmodify.setForeground(new java.awt.Color(0, 204, 204));
+        positionFieldmodify.setForeground(new java.awt.Color(15, 26, 51));
         positionFieldmodify.addActionListener(this::positionFieldmodifyActionPerformed);
 
-        employeeTypeLabelmodify.setFont(new java.awt.Font("Arial", 2, 18)); // NOI18N
-        employeeTypeLabelmodify.setForeground(new java.awt.Color(255, 51, 255));
+        employeeTypeLabelmodify.setFont(new java.awt.Font("Arial", 0, 16)); // NOI18N
+        employeeTypeLabelmodify.setForeground(new java.awt.Color(15, 26, 51));
         employeeTypeLabelmodify.setText("Employee Type:");
 
         employeeTypeComboBoxmodify.setFont(new java.awt.Font("Arial", 0, 18)); // NOI18N
@@ -193,97 +193,100 @@ public class ModifyEmployeeScreen extends javax.swing.JDialog {
         employeeTypeComboBoxmodify.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Full-Time", "Part-Time" }));
         employeeTypeComboBoxmodify.addActionListener(this::employeeTypeComboBoxmodifyActionPerformed);
 
-        salaryLabelmodify.setFont(new java.awt.Font("Arial", 2, 18)); // NOI18N
-        salaryLabelmodify.setForeground(new java.awt.Color(255, 51, 255));
+        salaryLabelmodify.setFont(new java.awt.Font("Arial", 0, 16)); // NOI18N
+        salaryLabelmodify.setForeground(new java.awt.Color(15, 26, 51));
         salaryLabelmodify.setText("Basic Salary:");
 
         salaryFieldmodify.setFont(new java.awt.Font("Arial", 0, 18)); // NOI18N
-        salaryFieldmodify.setForeground(new java.awt.Color(0, 204, 204));
+        salaryFieldmodify.setForeground(new java.awt.Color(15, 26, 51));
         salaryFieldmodify.addActionListener(this::salaryFieldmodifyActionPerformed);
 
-        BonusLabelmodify.setFont(new java.awt.Font("Arial", 2, 18)); // NOI18N
-        BonusLabelmodify.setForeground(new java.awt.Color(255, 51, 255));
+        BonusLabelmodify.setFont(new java.awt.Font("Arial", 0, 16)); // NOI18N
+        BonusLabelmodify.setForeground(new java.awt.Color(15, 26, 51));
         BonusLabelmodify.setText("Bonus:");
 
         BonusFieldmodify.setFont(new java.awt.Font("Arial", 0, 18)); // NOI18N
-        BonusFieldmodify.setForeground(new java.awt.Color(0, 204, 204));
+        BonusFieldmodify.setForeground(new java.awt.Color(15, 26, 51));
         BonusFieldmodify.addActionListener(this::BonusFieldmodifyActionPerformed);
 
-        HoursworkedLabelmodify.setFont(new java.awt.Font("Arial", 2, 18)); // NOI18N
-        HoursworkedLabelmodify.setForeground(new java.awt.Color(255, 51, 255));
+        HoursworkedLabelmodify.setFont(new java.awt.Font("Arial", 0, 16)); // NOI18N
+        HoursworkedLabelmodify.setForeground(new java.awt.Color(15, 26, 51));
         HoursworkedLabelmodify.setText("Hours Worked:");
 
         HoursWorkedFieldmodify.setFont(new java.awt.Font("Arial", 0, 18)); // NOI18N
-        HoursWorkedFieldmodify.setForeground(new java.awt.Color(0, 204, 204));
+        HoursWorkedFieldmodify.setForeground(new java.awt.Color(15, 26, 51));
         HoursWorkedFieldmodify.addActionListener(this::HoursWorkedFieldmodifyActionPerformed);
 
-        HourlyRateLabelmodify.setFont(new java.awt.Font("Arial", 2, 18)); // NOI18N
-        HourlyRateLabelmodify.setForeground(new java.awt.Color(255, 51, 255));
+        HourlyRateLabelmodify.setFont(new java.awt.Font("Arial", 0, 16)); // NOI18N
+        HourlyRateLabelmodify.setForeground(new java.awt.Color(15, 26, 51));
         HourlyRateLabelmodify.setText("Hourly Rate:");
 
         HourlyRateFieldmodify.setFont(new java.awt.Font("Arial", 0, 18)); // NOI18N
-        HourlyRateFieldmodify.setForeground(new java.awt.Color(0, 204, 204));
+        HourlyRateFieldmodify.setForeground(new java.awt.Color(15, 26, 51));
         HourlyRateFieldmodify.addActionListener(this::HourlyRateFieldmodifyActionPerformed);
 
-        modifyButton.setBackground(new java.awt.Color(0, 204, 51));
-        modifyButton.setFont(new java.awt.Font("Arial", 3, 18)); // NOI18N
+        modifyButton.setBackground(new java.awt.Color(15, 26, 51));
+        modifyButton.setFont(new java.awt.Font("Segoe UI Emoji", 1, 18)); // NOI18N
+        modifyButton.setForeground(new java.awt.Color(255, 255, 255));
         modifyButton.setText("Save");
         modifyButton.addActionListener(this::modifyButtonActionPerformed);
 
-        BackButton.setBackground(new java.awt.Color(204, 0, 0));
-        BackButton.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
+        BackButton.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
+        BackButton.setForeground(new java.awt.Color(15, 26, 51));
         BackButton.setText("<= Back");
+        BackButton.setBorder(null);
         BackButton.addActionListener(this::BackButtonActionPerformed);
 
-        ClearButton.setBackground(new java.awt.Color(204, 0, 0));
+        ClearButton.setBackground(new java.awt.Color(15, 26, 51));
         ClearButton.setFont(new java.awt.Font("Segoe UI Emoji", 1, 18)); // NOI18N
+        ClearButton.setForeground(new java.awt.Color(255, 255, 255));
         ClearButton.setText("Clear Details");
+        ClearButton.setBorder(null);
         ClearButton.addChangeListener(this::ClearButtonStateChanged);
         ClearButton.addActionListener(this::ClearButtonActionPerformed);
 
-        departmentIDfieldmodify.setFont(new java.awt.Font("Arial", 0, 18)); // NOI18N
-        departmentIDfieldmodify.setForeground(new java.awt.Color(0, 102, 102));
+        departmentIDfieldmodify.setFont(new java.awt.Font("Arial", 0, 16)); // NOI18N
+        departmentIDfieldmodify.setForeground(new java.awt.Color(15, 26, 51));
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
         layout.setHorizontalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(layout.createSequentialGroup()
-                .addContainerGap()
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addGroup(layout.createSequentialGroup()
-                        .addGap(11, 11, 11)
-                        .addComponent(BackButton, javax.swing.GroupLayout.PREFERRED_SIZE, 99, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addGap(146, 146, 146)
-                        .addComponent(modifyLabel))
-                    .addGroup(layout.createSequentialGroup()
-                        .addComponent(enterIDLabelmodify)
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                        .addComponent(idAutomaticGeneratedfieldmodify, javax.swing.GroupLayout.PREFERRED_SIZE, 150, javax.swing.GroupLayout.PREFERRED_SIZE))
                     .addGroup(layout.createSequentialGroup()
                         .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                             .addGroup(layout.createSequentialGroup()
-                                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING, false)
-                                    .addComponent(HoursworkedLabelmodify, javax.swing.GroupLayout.Alignment.LEADING, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                                    .addComponent(ageLabelmodify, javax.swing.GroupLayout.Alignment.LEADING, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                                    .addComponent(LastNameLabelmodify, javax.swing.GroupLayout.Alignment.LEADING, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                                    .addComponent(fistNameLabelmodify, javax.swing.GroupLayout.Alignment.LEADING, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                                    .addComponent(departementLabelmodify, javax.swing.GroupLayout.Alignment.LEADING, javax.swing.GroupLayout.DEFAULT_SIZE, 210, Short.MAX_VALUE)
-                                    .addComponent(positionLabelmodify, javax.swing.GroupLayout.Alignment.LEADING, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                                    .addComponent(employeeTypeLabelmodify, javax.swing.GroupLayout.Alignment.LEADING, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                                    .addComponent(salaryLabelmodify, javax.swing.GroupLayout.Alignment.LEADING, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
-                                .addGap(38, 38, 38)
-                                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
-                                    .addComponent(firstNameFieldmodify)
-                                    .addComponent(lastNameFieldmodify)
-                                    .addComponent(ageFieldmodify)
-                                    .addComponent(comboBoxDeppartementmodify, 0, 186, Short.MAX_VALUE)
-                                    .addComponent(positionFieldmodify)
-                                    .addComponent(employeeTypeComboBoxmodify, 0, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                                    .addComponent(salaryFieldmodify)
-                                    .addComponent(HoursWorkedFieldmodify)))
-                            .addComponent(modifyButton, javax.swing.GroupLayout.PREFERRED_SIZE, 200, javax.swing.GroupLayout.PREFERRED_SIZE))
-                        .addGap(130, 130, 130)
+                                .addGap(65, 65, 65)
+                                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                                    .addGroup(layout.createSequentialGroup()
+                                        .addComponent(enterIDLabelmodify)
+                                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                                        .addComponent(idAutomaticGeneratedfieldmodify, javax.swing.GroupLayout.PREFERRED_SIZE, 150, javax.swing.GroupLayout.PREFERRED_SIZE))
+                                    .addGroup(layout.createSequentialGroup()
+                                        .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING, false)
+                                            .addComponent(HoursworkedLabelmodify, javax.swing.GroupLayout.Alignment.LEADING, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                                            .addComponent(ageLabelmodify, javax.swing.GroupLayout.Alignment.LEADING, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                                            .addComponent(LastNameLabelmodify, javax.swing.GroupLayout.Alignment.LEADING, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                                            .addComponent(fistNameLabelmodify, javax.swing.GroupLayout.Alignment.LEADING, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                                            .addComponent(departementLabelmodify, javax.swing.GroupLayout.Alignment.LEADING, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                                            .addComponent(positionLabelmodify, javax.swing.GroupLayout.Alignment.LEADING, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                                            .addComponent(employeeTypeLabelmodify, javax.swing.GroupLayout.Alignment.LEADING, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                                            .addComponent(salaryLabelmodify, javax.swing.GroupLayout.Alignment.LEADING, javax.swing.GroupLayout.PREFERRED_SIZE, 210, javax.swing.GroupLayout.PREFERRED_SIZE))
+                                        .addGap(38, 38, 38)
+                                        .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
+                                            .addComponent(firstNameFieldmodify)
+                                            .addComponent(lastNameFieldmodify)
+                                            .addComponent(ageFieldmodify)
+                                            .addComponent(comboBoxDeppartementmodify, 0, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                                            .addComponent(positionFieldmodify)
+                                            .addComponent(employeeTypeComboBoxmodify, 0, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                                            .addComponent(salaryFieldmodify)
+                                            .addComponent(HoursWorkedFieldmodify, javax.swing.GroupLayout.PREFERRED_SIZE, 186, javax.swing.GroupLayout.PREFERRED_SIZE)))))
+                            .addGroup(layout.createSequentialGroup()
+                                .addGap(84, 84, 84)
+                                .addComponent(modifyButton, javax.swing.GroupLayout.PREFERRED_SIZE, 172, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                        .addGap(71, 71, 71)
                         .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                             .addGroup(layout.createSequentialGroup()
                                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
@@ -299,69 +302,81 @@ public class ModifyEmployeeScreen extends javax.swing.JDialog {
                                     .addGroup(layout.createSequentialGroup()
                                         .addGap(30, 30, 30)
                                         .addComponent(departmentIDfieldmodify, javax.swing.GroupLayout.PREFERRED_SIZE, 150, javax.swing.GroupLayout.PREFERRED_SIZE))))
-                            .addComponent(ClearButton, javax.swing.GroupLayout.PREFERRED_SIZE, 183, javax.swing.GroupLayout.PREFERRED_SIZE))))
-                .addContainerGap(113, Short.MAX_VALUE))
+                            .addComponent(ClearButton, javax.swing.GroupLayout.PREFERRED_SIZE, 183, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(212, 212, 212)
+                        .addComponent(modifyLabel))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(20, 20, 20)
+                        .addComponent(BackButton, javax.swing.GroupLayout.PREFERRED_SIZE, 100, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                .addContainerGap(131, Short.MAX_VALUE))
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
             .addGroup(javax.swing.GroupLayout.Alignment.LEADING, layout.createSequentialGroup()
+                .addContainerGap()
+                .addComponent(BackButton, javax.swing.GroupLayout.PREFERRED_SIZE, 32, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(18, 18, 18)
+                .addComponent(modifyLabel)
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addGroup(layout.createSequentialGroup()
-                        .addGap(65, 65, 65)
-                        .addComponent(modifyLabel))
+                        .addGap(215, 215, 215)
+                        .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                            .addComponent(departementIDLabelmodify)
+                            .addComponent(departmentIDfieldmodify))
+                        .addContainerGap(325, Short.MAX_VALUE))
                     .addGroup(layout.createSequentialGroup()
-                        .addGap(21, 21, 21)
-                        .addComponent(BackButton, javax.swing.GroupLayout.PREFERRED_SIZE, 67, javax.swing.GroupLayout.PREFERRED_SIZE)))
-                .addGap(37, 37, 37)
-                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(enterIDLabelmodify)
-                    .addComponent(idAutomaticGeneratedfieldmodify))
-                .addGap(18, 18, 18)
-                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(fistNameLabelmodify)
-                    .addComponent(firstNameFieldmodify, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addGap(18, 18, 18)
-                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(LastNameLabelmodify)
-                    .addComponent(lastNameFieldmodify, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addGap(18, 18, 18)
-                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(ageLabelmodify)
-                    .addComponent(ageFieldmodify, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addGap(18, 18, 18)
-                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(departementLabelmodify)
-                    .addComponent(comboBoxDeppartementmodify, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(departementIDLabelmodify)
-                    .addComponent(departmentIDfieldmodify))
-                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addGroup(layout.createSequentialGroup()
-                        .addGap(18, 18, 18)
-                        .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                            .addComponent(positionLabelmodify)
-                            .addComponent(positionFieldmodify, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
-                        .addGap(18, 18, 18)
-                        .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                            .addComponent(employeeTypeLabelmodify)
-                            .addComponent(employeeTypeComboBoxmodify, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
-                        .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                            .addComponent(salaryLabelmodify)
-                            .addComponent(salaryFieldmodify, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                            .addComponent(BonusLabelmodify)
-                            .addComponent(BonusFieldmodify, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
-                        .addGap(18, 18, 18)
-                        .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                            .addComponent(HoursworkedLabelmodify)
-                            .addComponent(HoursWorkedFieldmodify, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                            .addComponent(HourlyRateLabelmodify)
-                            .addComponent(HourlyRateFieldmodify, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 37, Short.MAX_VALUE)
-                        .addComponent(modifyButton, javax.swing.GroupLayout.PREFERRED_SIZE, 75, javax.swing.GroupLayout.PREFERRED_SIZE))
-                    .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
+                        .addGap(40, 40, 40)
+                        .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
+                            .addGroup(layout.createSequentialGroup()
+                                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                                    .addComponent(BonusLabelmodify)
+                                    .addComponent(BonusFieldmodify, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                                .addGap(18, 18, 18)
+                                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                                    .addComponent(HourlyRateLabelmodify)
+                                    .addComponent(HourlyRateFieldmodify, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                            .addGroup(layout.createSequentialGroup()
+                                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                                    .addComponent(enterIDLabelmodify)
+                                    .addComponent(idAutomaticGeneratedfieldmodify))
+                                .addGap(18, 18, 18)
+                                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                                    .addComponent(fistNameLabelmodify)
+                                    .addComponent(firstNameFieldmodify, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                                .addGap(18, 18, 18)
+                                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                                    .addComponent(LastNameLabelmodify)
+                                    .addComponent(lastNameFieldmodify, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                                .addGap(18, 18, 18)
+                                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                                    .addComponent(ageLabelmodify)
+                                    .addComponent(ageFieldmodify, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                                .addGap(18, 18, 18)
+                                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                                    .addComponent(departementLabelmodify)
+                                    .addComponent(comboBoxDeppartementmodify, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                                .addGap(18, 18, 18)
+                                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                                    .addComponent(positionLabelmodify)
+                                    .addComponent(positionFieldmodify, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                                .addGap(18, 18, 18)
+                                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                                    .addComponent(employeeTypeLabelmodify)
+                                    .addComponent(employeeTypeComboBoxmodify, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                                    .addComponent(salaryLabelmodify)
+                                    .addComponent(salaryFieldmodify, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                                .addGap(18, 18, 18)
+                                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                                    .addComponent(HoursworkedLabelmodify)
+                                    .addComponent(HoursWorkedFieldmodify, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))))
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                        .addComponent(ClearButton, javax.swing.GroupLayout.PREFERRED_SIZE, 71, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addContainerGap())))
+                        .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                            .addComponent(modifyButton, javax.swing.GroupLayout.PREFERRED_SIZE, 43, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(ClearButton, javax.swing.GroupLayout.PREFERRED_SIZE, 43, javax.swing.GroupLayout.PREFERRED_SIZE))
+                        .addGap(21, 21, 21))))
         );
 
         salaryLabelmodify.setVisible(false);

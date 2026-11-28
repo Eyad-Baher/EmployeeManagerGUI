@@ -7,8 +7,9 @@ package employeemanagergui;
 import DepartmentBackend.DepartmentFileHandling;
 import EmployeeBackend.*;
 import EmployeeFrontend.*;
-import Login.HomeScreen;
-import Login.LoginScreen;
+import LoginBackend.AdminFileHandler;
+import LoginFrontend.HomeScreen;
+import LoginFrontend.LoginScreen;
 
 /**
  *
@@ -23,6 +24,7 @@ public class EmployeeManagerGUI {
         // TODO code application logic here
         DepartmentFileHandling.readFile();
         EmployeeFileHandler.loadFile();   // 1st: fill the list from EmployeeDetails.csv
+        AdminFileHandler.loadFile();
         java.awt.EventQueue.invokeLater(() -> new LoginScreen().setVisible(true));
         //java.awt.EventQueue.invokeLater(() -> new HomeScreen().setVisible(true));
 
