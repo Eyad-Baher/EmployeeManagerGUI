@@ -20,6 +20,7 @@ public class HomeScreen extends javax.swing.JFrame {
      */
     public HomeScreen() {
         initComponents();
+          getContentPane().setBackground(new java.awt.Color(207, 216, 255));
     }
 
     /**
@@ -38,59 +39,62 @@ public class HomeScreen extends javax.swing.JFrame {
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
-        jLabel4.setFont(new java.awt.Font("Serif", 1, 24)); // NOI18N
-        jLabel4.setForeground(new java.awt.Color(0, 0, 153));
+        jLabel4.setFont(new java.awt.Font("SansSerif", 1, 20)); // NOI18N
+        jLabel4.setForeground(new java.awt.Color(15, 26, 51));
         jLabel4.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
-        jLabel4.setText("Employee Management System");
+        jLabel4.setText("Welcome to Employee Management System !");
 
-        logOutButton.setBackground(new java.awt.Color(255, 0, 0));
-        logOutButton.setFont(new java.awt.Font("Segoe UI Semibold", 2, 14)); // NOI18N
+        logOutButton.setFont(new java.awt.Font("Segoe UI Semibold", 0, 14)); // NOI18N
+        logOutButton.setForeground(new java.awt.Color(27, 42, 92));
         logOutButton.setText("Log out ");
-        logOutButton.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
+        logOutButton.setBorder(null);
         logOutButton.addActionListener(this::logOutButtonActionPerformed);
 
-        employeeManagementButton.setBackground(new java.awt.Color(102, 255, 204));
-        employeeManagementButton.setFont(new java.awt.Font("Segoe UI Semibold", 2, 14)); // NOI18N
-        employeeManagementButton.setForeground(new java.awt.Color(0, 0, 153));
+        employeeManagementButton.setBackground(new java.awt.Color(15, 26, 51));
+        employeeManagementButton.setFont(new java.awt.Font("Segoe UI Semibold", 0, 14)); // NOI18N
+        employeeManagementButton.setForeground(new java.awt.Color(255, 255, 255));
         employeeManagementButton.setText("Employee Management");
-        employeeManagementButton.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
+        employeeManagementButton.setBorder(null);
         employeeManagementButton.addActionListener(this::employeeManagementButtonActionPerformed);
 
-        departmentManagementButton.setBackground(new java.awt.Color(102, 255, 204));
-        departmentManagementButton.setFont(new java.awt.Font("Segoe UI Semibold", 2, 14)); // NOI18N
-        departmentManagementButton.setForeground(new java.awt.Color(0, 0, 153));
+        departmentManagementButton.setBackground(new java.awt.Color(15, 26, 51));
+        departmentManagementButton.setFont(new java.awt.Font("Segoe UI Semibold", 0, 14)); // NOI18N
+        departmentManagementButton.setForeground(new java.awt.Color(255, 255, 255));
         departmentManagementButton.setText("Department Management");
-        departmentManagementButton.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
+        departmentManagementButton.setBorder(null);
         departmentManagementButton.addActionListener(this::departmentManagementButtonActionPerformed);
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
         layout.setHorizontalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addComponent(jLabel4, javax.swing.GroupLayout.Alignment.TRAILING, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
             .addGroup(layout.createSequentialGroup()
-                .addGap(46, 46, 46)
-                .addComponent(employeeManagementButton)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 68, Short.MAX_VALUE)
-                .addComponent(departmentManagementButton)
-                .addGap(33, 33, 33))
+                .addGap(28, 28, 28)
+                .addComponent(employeeManagementButton, javax.swing.GroupLayout.PREFERRED_SIZE, 171, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                .addComponent(departmentManagementButton, javax.swing.GroupLayout.PREFERRED_SIZE, 182, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(34, 34, 34))
             .addGroup(layout.createSequentialGroup()
-                .addGap(78, 78, 78)
-                .addComponent(logOutButton, javax.swing.GroupLayout.PREFERRED_SIZE, 77, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(20, 20, 20)
+                .addComponent(logOutButton, javax.swing.GroupLayout.PREFERRED_SIZE, 75, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
+                .addContainerGap()
+                .addComponent(jLabel4, javax.swing.GroupLayout.DEFAULT_SIZE, 458, Short.MAX_VALUE)
+                .addContainerGap())
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(layout.createSequentialGroup()
-                .addGap(23, 23, 23)
-                .addComponent(jLabel4)
-                .addGap(63, 63, 63)
+                .addGap(27, 27, 27)
+                .addComponent(jLabel4, javax.swing.GroupLayout.PREFERRED_SIZE, 49, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(43, 43, 43)
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(employeeManagementButton, javax.swing.GroupLayout.PREFERRED_SIZE, 38, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(departmentManagementButton, javax.swing.GroupLayout.PREFERRED_SIZE, 38, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 73, Short.MAX_VALUE)
-                .addComponent(logOutButton, javax.swing.GroupLayout.PREFERRED_SIZE, 32, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addGap(39, 39, 39))
+                    .addComponent(employeeManagementButton, javax.swing.GroupLayout.PREFERRED_SIZE, 29, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(departmentManagementButton, javax.swing.GroupLayout.PREFERRED_SIZE, 29, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 110, Short.MAX_VALUE)
+                .addComponent(logOutButton, javax.swing.GroupLayout.PREFERRED_SIZE, 28, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(14, 14, 14))
         );
 
         pack();
