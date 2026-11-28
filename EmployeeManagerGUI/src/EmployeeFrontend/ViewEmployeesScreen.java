@@ -237,7 +237,7 @@ public class ViewEmployeesScreen extends javax.swing.JFrame {
     }
 
     sorter.setRowFilter(
-            javax.swing.RowFilter.regexFilter("(?i)" + java.util.regex.Pattern.quote(text)));
+            javax.swing.RowFilter.regexFilter("(?i)" + java.util.regex.Pattern.quote(text),0));
 
     if (employeesTable.getRowCount() == 0) {
         JOptionPane.showMessageDialog(this, "No employee matches \"" + text + "\"",
