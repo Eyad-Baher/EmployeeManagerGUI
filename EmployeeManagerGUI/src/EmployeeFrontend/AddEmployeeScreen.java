@@ -9,6 +9,7 @@ import EmployeeBackend.Employee;
 import EmployeeBackend.EmployeeManager;
 import javax.swing.JOptionPane;
 import DepartmentBackend.*;
+import LoginBackend.Admin;
 
 /**
  *
@@ -85,6 +86,7 @@ public class AddEmployeeScreen extends javax.swing.JFrame {
         CreateButton1 = new javax.swing.JButton();
         BackButton = new javax.swing.JButton();
         departmentIDfield = new javax.swing.JLabel();
+        UserLabel = new javax.swing.JLabel();
 
         jLabel2.setText("jLabel2");
 
@@ -217,6 +219,9 @@ public class AddEmployeeScreen extends javax.swing.JFrame {
         departmentIDfield.setFont(new java.awt.Font("Arial", 0, 14)); // NOI18N
         departmentIDfield.setForeground(new java.awt.Color(15, 26, 51));
 
+        UserLabel.setIcon(new javax.swing.ImageIcon(getClass().getResource("/LoginFrontend/UserIcon.png"))); // NOI18N
+        UserLabel.setText("User-name: "+Admin.getAdminNameCorrect());
+
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
         layout.setHorizontalGroup(
@@ -286,14 +291,21 @@ public class AddEmployeeScreen extends javax.swing.JFrame {
             .addGroup(layout.createSequentialGroup()
                 .addGap(14, 14, 14)
                 .addComponent(BackButton, javax.swing.GroupLayout.PREFERRED_SIZE, 91, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+                .addGap(512, 512, 512)
+                .addComponent(UserLabel, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                .addGap(307, 307, 307))
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
             .addGroup(layout.createSequentialGroup()
                 .addContainerGap()
-                .addComponent(BackButton, javax.swing.GroupLayout.PREFERRED_SIZE, 30, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addGap(29, 29, 29)
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(layout.createSequentialGroup()
+                        .addComponent(BackButton, javax.swing.GroupLayout.PREFERRED_SIZE, 30, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addGap(29, 29, 29))
+                    .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
+                        .addComponent(UserLabel)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)))
                 .addComponent(addEmployeeLabel)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 44, Short.MAX_VALUE)
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
@@ -686,6 +698,7 @@ public class AddEmployeeScreen extends javax.swing.JFrame {
     private javax.swing.JTextField HoursWorkedField;
     private javax.swing.JLabel HoursworkedLabel;
     private javax.swing.JLabel LastNameLabel;
+    private javax.swing.JLabel UserLabel;
     private javax.swing.JLabel addEmployeeLabel;
     private javax.swing.JTextField ageField;
     private javax.swing.JLabel ageLabel;

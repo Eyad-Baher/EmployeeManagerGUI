@@ -12,15 +12,18 @@ import DepartmentBackend.DepartmentFileHandling;
 import EmployeeBackend.EmployeeFileHandler;
 import LoginBackend.AdminFileHandler;
 import LoginFrontend.*;
+import javax.swing.SwingUtilities;
 
 public class RunGUILab {
 
     public static void runGUISystem() {
         AdminFileHandler.loadFile();
         DepartmentFileHandling.readFile();
-        EmployeeFileHandler.loadFile();   
-        LoginScreen logScreen = new LoginScreen();
-        logScreen.setVisible(true);
+        EmployeeFileHandler.loadFile();
+        SwingUtilities.invokeLater(() -> {
+            LoginScreen login = new LoginScreen();
+            login.setVisible(true);
+        });
     }
 
 }

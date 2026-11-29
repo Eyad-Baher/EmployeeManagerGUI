@@ -10,6 +10,7 @@ import java.io.BufferedReader;
 import java.io.FileNotFoundException;
 import java.io.FileReader;
 import java.io.IOException;
+import javax.swing.JOptionPane;
 
 /**
  *
@@ -32,10 +33,9 @@ public class AdminFileHandler {
             }
             freader.close();
         } catch (FileNotFoundException ex) {
-            System.getLogger(AdminFileHandler.class.getName()).log(System.Logger.Level.ERROR, (String) null, ex);
-        
+            return;
             } catch (IOException ex) {
-                System.getLogger(AdminFileHandler.class.getName()).log(System.Logger.Level.ERROR, (String) null, ex);
+                JOptionPane.showMessageDialog(null, "Error occured while loading", "Error", JOptionPane.ERROR_MESSAGE);
             }
         
     }
