@@ -34,7 +34,7 @@ public class AddEmployeeScreen extends javax.swing.JFrame {
      */
     public AddEmployeeScreen() {
         initComponents();
-        
+        getContentPane().setBackground(new java.awt.Color(207, 216, 255));
         comboBoxDeppartement.removeAllItems();
         for (Department d : DepartmentManager.getDepList()) {
             comboBoxDeppartement.addItem(d.getName());
@@ -82,20 +82,20 @@ public class AddEmployeeScreen extends javax.swing.JFrame {
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
-        addEmployeeLabel.setFont(new java.awt.Font("Serif", 1, 24)); // NOI18N
-        addEmployeeLabel.setForeground(new java.awt.Color(0, 0, 204));
+        addEmployeeLabel.setFont(new java.awt.Font("SansSerif", 1, 24)); // NOI18N
+        addEmployeeLabel.setForeground(new java.awt.Color(15, 26, 51));
         addEmployeeLabel.setText("Add employee with desired details");
 
-        enterIDLabel.setFont(new java.awt.Font("Arial", 2, 18)); // NOI18N
-        enterIDLabel.setForeground(new java.awt.Color(255, 51, 255));
+        enterIDLabel.setFont(new java.awt.Font("Arial", 0, 16)); // NOI18N
+        enterIDLabel.setForeground(new java.awt.Color(15, 26, 51));
         enterIDLabel.setText("Employee ID (automatically generated):");
 
         idAutomaticGeneratedLabel.setFont(new java.awt.Font("Arial", 0, 18)); // NOI18N
         idAutomaticGeneratedLabel.setForeground(new java.awt.Color(0, 204, 204));
         idAutomaticGeneratedLabel.setText(String.valueOf(Employee.getEmployeeNum()));
 
-        fistNameLabel.setFont(new java.awt.Font("Arial", 2, 18)); // NOI18N
-        fistNameLabel.setForeground(new java.awt.Color(255, 51, 255));
+        fistNameLabel.setFont(new java.awt.Font("Arial", 0, 16)); // NOI18N
+        fistNameLabel.setForeground(new java.awt.Color(15, 26, 51));
         fistNameLabel.setText("First Name:");
 
         firstNameField.setFont(new java.awt.Font("Arial", 0, 18)); // NOI18N
@@ -106,22 +106,22 @@ public class AddEmployeeScreen extends javax.swing.JFrame {
         LastNameLabel.setText("Last Name:");
 
         lastNameField.setFont(new java.awt.Font("Arial", 0, 18)); // NOI18N
-        lastNameField.setForeground(new java.awt.Color(0, 255, 204));
+        lastNameField.setForeground(new java.awt.Color(15, 26, 51));
         lastNameField.addActionListener(this::lastNameFieldActionPerformed);
 
-        ageLabel.setFont(new java.awt.Font("Arial", 2, 18)); // NOI18N
-        ageLabel.setForeground(new java.awt.Color(255, 51, 255));
+        ageLabel.setFont(new java.awt.Font("Arial", 0, 16)); // NOI18N
+        ageLabel.setForeground(new java.awt.Color(15, 26, 51));
         ageLabel.setText("Age:");
 
         ageField.setFont(new java.awt.Font("Arial", 0, 18)); // NOI18N
         ageField.setForeground(new java.awt.Color(0, 204, 204));
 
-        departementLabel.setFont(new java.awt.Font("Arial", 2, 18)); // NOI18N
-        departementLabel.setForeground(new java.awt.Color(255, 51, 255));
+        departementLabel.setFont(new java.awt.Font("Arial", 0, 16)); // NOI18N
+        departementLabel.setForeground(new java.awt.Color(15, 26, 51));
         departementLabel.setText("Department ID:");
 
         comboBoxDeppartement.setFont(new java.awt.Font("Arial", 0, 18)); // NOI18N
-        comboBoxDeppartement.setForeground(new java.awt.Color(0, 204, 204));
+        comboBoxDeppartement.setForeground(new java.awt.Color(15, 26, 51));
         comboBoxDeppartement.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "IT", "Human Resources", "Finance", "Marketing", "Sales" }));
         comboBoxDeppartement.addActionListener(this::comboBoxDeppartementActionPerformed);
         comboBoxDeppartement.addKeyListener(new java.awt.event.KeyAdapter() {
@@ -130,58 +130,58 @@ public class AddEmployeeScreen extends javax.swing.JFrame {
             }
         });
 
-        positionLabel.setFont(new java.awt.Font("Arial", 2, 18)); // NOI18N
-        positionLabel.setForeground(new java.awt.Color(255, 51, 255));
+        positionLabel.setFont(new java.awt.Font("Arial", 0, 16)); // NOI18N
+        positionLabel.setForeground(new java.awt.Color(15, 26, 51));
         positionLabel.setText("Position:");
 
         positionField.setFont(new java.awt.Font("Arial", 0, 18)); // NOI18N
         positionField.setForeground(new java.awt.Color(0, 204, 204));
 
-        employeeTypeLabel.setFont(new java.awt.Font("Arial", 2, 18)); // NOI18N
-        employeeTypeLabel.setForeground(new java.awt.Color(255, 51, 255));
+        employeeTypeLabel.setFont(new java.awt.Font("Arial", 0, 16)); // NOI18N
+        employeeTypeLabel.setForeground(new java.awt.Color(15, 26, 51));
         employeeTypeLabel.setText("Employee Type:");
 
         employeeTypeComboBox.setFont(new java.awt.Font("Arial", 0, 18)); // NOI18N
-        employeeTypeComboBox.setForeground(new java.awt.Color(0, 204, 204));
+        employeeTypeComboBox.setForeground(new java.awt.Color(15, 26, 51));
         employeeTypeComboBox.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Full-Time", "Part-Time" }));
         employeeTypeComboBox.addActionListener(this::employeeTypeComboBoxActionPerformed);
 
         BonusField.setFont(new java.awt.Font("Arial", 0, 18)); // NOI18N
-        BonusField.setForeground(new java.awt.Color(0, 204, 204));
+        BonusField.setForeground(new java.awt.Color(15, 26, 51));
         BonusField.addActionListener(this::BonusFieldActionPerformed);
 
-        salaryLabel.setFont(new java.awt.Font("Arial", 2, 18)); // NOI18N
-        salaryLabel.setForeground(new java.awt.Color(255, 51, 255));
+        salaryLabel.setFont(new java.awt.Font("Arial", 0, 16)); // NOI18N
+        salaryLabel.setForeground(new java.awt.Color(15, 26, 51));
         salaryLabel.setText("Basic Salary:");
 
-        BonusLabel.setFont(new java.awt.Font("Arial", 2, 18)); // NOI18N
-        BonusLabel.setForeground(new java.awt.Color(255, 51, 255));
+        BonusLabel.setFont(new java.awt.Font("Arial", 0, 16)); // NOI18N
+        BonusLabel.setForeground(new java.awt.Color(15, 26, 51));
         BonusLabel.setText("Bonus:");
 
         salaryField1.setFont(new java.awt.Font("Arial", 0, 18)); // NOI18N
         salaryField1.setForeground(new java.awt.Color(0, 204, 204));
         salaryField1.addActionListener(this::salaryField1ActionPerformed);
 
-        departementLabel1.setFont(new java.awt.Font("Arial", 2, 18)); // NOI18N
-        departementLabel1.setForeground(new java.awt.Color(255, 51, 255));
+        departementLabel1.setFont(new java.awt.Font("Arial", 0, 16)); // NOI18N
+        departementLabel1.setForeground(new java.awt.Color(15, 26, 51));
         departementLabel1.setText("Department Name:");
 
         firstNameField1.setFont(new java.awt.Font("Arial", 0, 18)); // NOI18N
         firstNameField1.setForeground(new java.awt.Color(0, 255, 204));
 
-        HoursworkedLabel.setFont(new java.awt.Font("Arial", 2, 18)); // NOI18N
-        HoursworkedLabel.setForeground(new java.awt.Color(255, 51, 255));
+        HoursworkedLabel.setFont(new java.awt.Font("Arial", 0, 16)); // NOI18N
+        HoursworkedLabel.setForeground(new java.awt.Color(15, 26, 51));
         HoursworkedLabel.setText("Hours Worked:");
 
-        HourlyRateLabel.setFont(new java.awt.Font("Arial", 2, 18)); // NOI18N
-        HourlyRateLabel.setForeground(new java.awt.Color(255, 51, 255));
+        HourlyRateLabel.setFont(new java.awt.Font("Arial", 0, 16)); // NOI18N
+        HourlyRateLabel.setForeground(new java.awt.Color(15, 26, 51));
         HourlyRateLabel.setText("Hourly Rate:");
 
         HourlyRateField.setFont(new java.awt.Font("Arial", 0, 18)); // NOI18N
         HourlyRateField.setForeground(new java.awt.Color(0, 204, 204));
 
         HoursWorkedField.setFont(new java.awt.Font("Arial", 0, 18)); // NOI18N
-        HoursWorkedField.setForeground(new java.awt.Color(0, 204, 204));
+        HoursWorkedField.setForeground(new java.awt.Color(15, 26, 51));
         HoursWorkedField.addActionListener(this::HoursWorkedFieldActionPerformed);
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
@@ -386,27 +386,7 @@ public class AddEmployeeScreen extends javax.swing.JFrame {
     /**
      * @param args the command line arguments
      */
-    public static void main(String args[]) {
-        /* Set the Nimbus look and feel */
-        //<editor-fold defaultstate="collapsed" desc=" Look and feel setting code (optional) ">
-        /* If Nimbus (introduced in Java SE 6) is not available, stay with the default look and feel.
-         * For details see http://download.oracle.com/javase/tutorial/uiswing/lookandfeel/plaf.html 
-         */
-        try {
-            for (javax.swing.UIManager.LookAndFeelInfo info : javax.swing.UIManager.getInstalledLookAndFeels()) {
-                if ("Nimbus".equals(info.getName())) {
-                    javax.swing.UIManager.setLookAndFeel(info.getClassName());
-                    break;
-                }
-            }
-        } catch (ReflectiveOperationException | javax.swing.UnsupportedLookAndFeelException ex) {
-            logger.log(java.util.logging.Level.SEVERE, null, ex);
-        }
-        //</editor-fold>
 
-        /* Create and display the form */
-        java.awt.EventQueue.invokeLater(() -> new AddEmployeeScreen().setVisible(true));
-    }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
     private javax.swing.JTextField BonusField;
@@ -416,6 +396,7 @@ public class AddEmployeeScreen extends javax.swing.JFrame {
     private javax.swing.JTextField HoursWorkedField;
     private javax.swing.JLabel HoursworkedLabel;
     private javax.swing.JLabel LastNameLabel;
+    private javax.swing.JLabel UserLabel;
     private javax.swing.JLabel addEmployeeLabel;
     private javax.swing.JTextField ageField;
     private javax.swing.JLabel ageLabel;

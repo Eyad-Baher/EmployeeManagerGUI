@@ -43,7 +43,7 @@ public class DepartmentManager {
         return depList;
     }
     
-    //mariam's addDepartment:
+    
     public static boolean addDepartment(String name)
     {
         if(name==null || name.trim().equals(""))
@@ -64,7 +64,7 @@ public class DepartmentManager {
     }
     
     
-    //mariam's loadDepartment:
+    
     public static void loadDepartment(String name, int id){
         
         if(name==null || name.trim().equals(""))
@@ -89,7 +89,7 @@ public class DepartmentManager {
             int found = 0;
             for (Employee e : EmployeeManager.getEmployees())
             {
-                if (target.getName().equalsIgnoreCase(e.getDepartment().getName()))
+                if (e.getDepartment() != null && e.getDepartment().getName() != null && target.getName().equalsIgnoreCase(e.getDepartment().getName()))
                 {
                     found = 1;
                     break;
@@ -103,13 +103,13 @@ public class DepartmentManager {
     }
     
     
-    //mariam's getDepEmps:
+    
     public static ArrayList<Employee> getDepEmps(Department dep)
     {
         ArrayList<Employee> depEmps = new ArrayList();
         for(Employee e: EmployeeManager.getEmployees())
         {
-            if(dep.getName().trim().equalsIgnoreCase(e.getDepartment().getName().trim()))
+            if(e.getDepartment() != null && e.getDepartment().getName() != null && dep.getName().trim().equalsIgnoreCase(e.getDepartment().getName().trim()))
                 depEmps.add(e);
         }
         return depEmps;

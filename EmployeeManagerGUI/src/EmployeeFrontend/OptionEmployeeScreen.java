@@ -4,9 +4,8 @@
  */
 package EmployeeFrontend;
 
-import EmployeeBackend.EmployeeFileHandler;
-import Login.HomeScreen;
-import javax.swing.JOptionPane;
+import LoginFrontend.HomeScreen;
+import LoginBackend.Admin;
 
 /**
  *
@@ -21,7 +20,7 @@ public class OptionEmployeeScreen extends javax.swing.JFrame {
      */
     public OptionEmployeeScreen() {
         initComponents();
-        
+        getContentPane().setBackground(new java.awt.Color(207, 216, 255));
     }
 
     /**
@@ -37,33 +36,36 @@ public class OptionEmployeeScreen extends javax.swing.JFrame {
         chooseLabel = new javax.swing.JLabel();
         addButton = new javax.swing.JButton();
         viewButton = new javax.swing.JButton();
-        addPhoto = new javax.swing.JLabel();
-        viewPhoto = new javax.swing.JLabel();
         backButton = new javax.swing.JButton();
+        AddEmpsIcon = new javax.swing.JLabel();
+        ViewEmpsIcon = new javax.swing.JLabel();
+        UserLabel = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
         setBackground(new java.awt.Color(51, 51, 0));
 
         welcomeLabel.setBackground(new java.awt.Color(255, 0, 153));
-        welcomeLabel.setFont(new java.awt.Font("Serif", 1, 24)); // NOI18N
-        welcomeLabel.setForeground(new java.awt.Color(0, 0, 204));
+        welcomeLabel.setFont(new java.awt.Font("SansSerif", 1, 24)); // NOI18N
+        welcomeLabel.setForeground(new java.awt.Color(15, 26, 51));
         welcomeLabel.setText("Welcome to Employee Management System!");
 
         chooseLabel.setBackground(new java.awt.Color(255, 0, 153));
-        chooseLabel.setFont(new java.awt.Font("Arial", 1, 18)); // NOI18N
-        chooseLabel.setForeground(new java.awt.Color(241, 20, 36));
+        chooseLabel.setFont(new java.awt.Font("SansSerif", 1, 18)); // NOI18N
+        chooseLabel.setForeground(new java.awt.Color(15, 26, 51));
         chooseLabel.setText("choose one of the below options:");
 
-        addButton.setBackground(new java.awt.Color(102, 255, 204));
-        addButton.setFont(new java.awt.Font("Segoe UI Semibold", 3, 14)); // NOI18N
-        addButton.setForeground(new java.awt.Color(0, 0, 153));
+        addButton.setBackground(new java.awt.Color(15, 26, 51));
+        addButton.setFont(new java.awt.Font("Segoe UI Semibold", 1, 18)); // NOI18N
+        addButton.setForeground(new java.awt.Color(255, 255, 255));
         addButton.setText("Add Employee");
+        addButton.setBorder(null);
         addButton.addActionListener(this::addButtonActionPerformed);
 
-        viewButton.setBackground(new java.awt.Color(102, 255, 204));
-        viewButton.setFont(new java.awt.Font("Segoe UI Semibold", 3, 14)); // NOI18N
-        viewButton.setForeground(new java.awt.Color(0, 0, 153));
+        viewButton.setBackground(new java.awt.Color(15, 26, 51));
+        viewButton.setFont(new java.awt.Font("Segoe UI Semibold", 1, 18)); // NOI18N
+        viewButton.setForeground(new java.awt.Color(255, 255, 255));
         viewButton.setText("View Employees");
+        viewButton.setBorder(null);
         viewButton.addActionListener(this::viewButtonActionPerformed);
 
         addPhoto.setIcon(new javax.swing.ImageIcon("C:\\Users\\abdel\\OneDrive\\Documents\\NetBeansProjects\\EmployeeManagerGUI\\EmployeeManagerGUI\\add-employee-icon-128.png")); // NOI18N
@@ -84,6 +86,13 @@ public class OptionEmployeeScreen extends javax.swing.JFrame {
         jButton1.setText("Log-out");
         jButton1.addActionListener(this::jButton1ActionPerformed);
 
+        AddEmpsIcon.setIcon(new javax.swing.ImageIcon(getClass().getResource("/EmployeeFrontend/Add_employee.png"))); // NOI18N
+
+        ViewEmpsIcon.setIcon(new javax.swing.ImageIcon(getClass().getResource("/EmployeeFrontend/View_employees.png"))); // NOI18N
+
+        UserLabel.setIcon(new javax.swing.ImageIcon(getClass().getResource("/LoginFrontend/UserIcon.png"))); // NOI18N
+        UserLabel.setText("User-name: "+Admin.getAdminNameCorrect());
+
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
         layout.setHorizontalGroup(
@@ -91,48 +100,54 @@ public class OptionEmployeeScreen extends javax.swing.JFrame {
             .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addGroup(layout.createSequentialGroup()
-                        .addGap(29, 29, 29)
-                        .addComponent(addPhoto, javax.swing.GroupLayout.PREFERRED_SIZE, 170, javax.swing.GroupLayout.PREFERRED_SIZE))
+                        .addGap(94, 94, 94)
+                        .addComponent(addButton, javax.swing.GroupLayout.PREFERRED_SIZE, 178, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                        .addComponent(viewButton, javax.swing.GroupLayout.PREFERRED_SIZE, 178, javax.swing.GroupLayout.PREFERRED_SIZE))
                     .addGroup(layout.createSequentialGroup()
-                        .addGap(14, 14, 14)
-                        .addComponent(addButton, javax.swing.GroupLayout.PREFERRED_SIZE, 170, javax.swing.GroupLayout.PREFERRED_SIZE)))
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 294, Short.MAX_VALUE)
-                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addComponent(viewPhoto, javax.swing.GroupLayout.PREFERRED_SIZE, 170, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(viewButton))
-                .addGap(37, 37, 37))
+                        .addGap(150, 150, 150)
+                        .addComponent(AddEmpsIcon)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                        .addComponent(ViewEmpsIcon)
+                        .addGap(53, 53, 53)))
+                .addGap(62, 62, 62))
             .addGroup(layout.createSequentialGroup()
-                .addGap(201, 201, 201)
-                .addComponent(chooseLabel)
-                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
-            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
-                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                .addComponent(backButton, javax.swing.GroupLayout.PREFERRED_SIZE, 107, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addGap(18, 18, 18)
-                .addComponent(welcomeLabel)
-                .addGap(112, 112, 112))
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(213, 213, 213)
+                        .addComponent(chooseLabel))
+                    .addGroup(layout.createSequentialGroup()
+                        .addGap(108, 108, 108)
+                        .addComponent(welcomeLabel)))
+                .addContainerGap(47, Short.MAX_VALUE))
+            .addGroup(layout.createSequentialGroup()
+                .addGap(14, 14, 14)
+                .addComponent(backButton, javax.swing.GroupLayout.PREFERRED_SIZE, 71, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                .addComponent(UserLabel, javax.swing.GroupLayout.PREFERRED_SIZE, 191, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(22, 22, 22))
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(layout.createSequentialGroup()
                 .addGap(12, 12, 12)
-                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addComponent(welcomeLabel)
-                    .addComponent(backButton, javax.swing.GroupLayout.PREFERRED_SIZE, 49, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(backButton, javax.swing.GroupLayout.PREFERRED_SIZE, 28, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(UserLabel, javax.swing.GroupLayout.PREFERRED_SIZE, 28, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                .addComponent(welcomeLabel)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                 .addComponent(chooseLabel)
+                .addGap(35, 35, 35)
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addGroup(layout.createSequentialGroup()
-                        .addGap(84, 84, 84)
-                        .addComponent(viewPhoto, javax.swing.GroupLayout.PREFERRED_SIZE, 149, javax.swing.GroupLayout.PREFERRED_SIZE))
-                    .addGroup(layout.createSequentialGroup()
-                        .addGap(78, 78, 78)
-                        .addComponent(addPhoto, javax.swing.GroupLayout.PREFERRED_SIZE, 149, javax.swing.GroupLayout.PREFERRED_SIZE)))
-                .addGap(18, 18, 18)
-                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addComponent(viewButton)
-                    .addComponent(addButton))
-                .addContainerGap(152, Short.MAX_VALUE))
+                        .addComponent(AddEmpsIcon, javax.swing.GroupLayout.PREFERRED_SIZE, 70, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                        .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                            .addComponent(addButton, javax.swing.GroupLayout.PREFERRED_SIZE, 45, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(viewButton, javax.swing.GroupLayout.PREFERRED_SIZE, 48, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                    .addComponent(ViewEmpsIcon))
+                .addContainerGap(89, Short.MAX_VALUE))
         );
 
         pack();
@@ -147,15 +162,6 @@ public class OptionEmployeeScreen extends javax.swing.JFrame {
 
     }//GEN-LAST:event_addButtonActionPerformed
 
-    private void viewButtonActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_viewButtonActionPerformed
-        // TODO add your handling code here:
-        ViewEmployeesScreen viewScreen = new ViewEmployeesScreen();
-        
-        this.dispose();
-        viewScreen.setVisible(true);
-        
-    }//GEN-LAST:event_viewButtonActionPerformed
-
     private void backButtonActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_backButtonActionPerformed
         // TODO add your handling code here:
         HomeScreen hS = new HomeScreen();
@@ -164,38 +170,27 @@ public class OptionEmployeeScreen extends javax.swing.JFrame {
         hS.setVisible(true);
     }//GEN-LAST:event_backButtonActionPerformed
 
+    private void viewButtonActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_viewButtonActionPerformed
+        // TODO add your handling code here:
+        ViewEmployeesScreen viewScreen = new ViewEmployeesScreen();
+
+        this.dispose();
+        viewScreen.setVisible(true);
+
+    }//GEN-LAST:event_viewButtonActionPerformed
+
     /**
      * @param args the command line arguments
      */
-    public static void main(String args[]) {
-        /* Set the Nimbus look and feel */
-        //<editor-fold defaultstate="collapsed" desc=" Look and feel setting code (optional) ">
-        /* If Nimbus (introduced in Java SE 6) is not available, stay with the default look and feel.
-         * For details see http://download.oracle.com/javase/tutorial/uiswing/lookandfeel/plaf.html 
-         */
-        try {
-            for (javax.swing.UIManager.LookAndFeelInfo info : javax.swing.UIManager.getInstalledLookAndFeels()) {
-                if ("Nimbus".equals(info.getName())) {
-                    javax.swing.UIManager.setLookAndFeel(info.getClassName());
-                    break;
-                }
-            }
-        } catch (ReflectiveOperationException | javax.swing.UnsupportedLookAndFeelException ex) {
-            logger.log(java.util.logging.Level.SEVERE, null, ex);
-        }
-        //</editor-fold>
-
-        /* Create and display the form */
-        java.awt.EventQueue.invokeLater(() -> new OptionEmployeeScreen().setVisible(true));
-    }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
+    private javax.swing.JLabel AddEmpsIcon;
+    private javax.swing.JLabel UserLabel;
+    private javax.swing.JLabel ViewEmpsIcon;
     private javax.swing.JButton addButton;
-    private javax.swing.JLabel addPhoto;
     private javax.swing.JButton backButton;
     private javax.swing.JLabel chooseLabel;
     private javax.swing.JButton viewButton;
-    private javax.swing.JLabel viewPhoto;
     private javax.swing.JLabel welcomeLabel;
     // End of variables declaration//GEN-END:variables
 }

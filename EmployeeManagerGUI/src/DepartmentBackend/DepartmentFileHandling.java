@@ -72,7 +72,7 @@ public class DepartmentFileHandling {
                 
             } fwriter.close();
         } catch (IOException ex) {
-            System.getLogger(DepartmentFileHandling.class.getName()).log(System.Logger.Level.ERROR, (String) null, ex);
+            JOptionPane.showMessageDialog(null, "Error occured while loading", "Error", JOptionPane.ERROR_MESSAGE);
         }
         
     }
@@ -86,7 +86,7 @@ public class DepartmentFileHandling {
             fwriter.close();
             return true;
         } catch (IOException ex) {
-            //System.getLogger(DepartmentFileHandling.class.getName()).log(System.Logger.Level.ERROR, (String) null, ex);
+            JOptionPane.showMessageDialog(null, "Error occured while loading", "Error", JOptionPane.ERROR_MESSAGE);
             return false;
         }
     }

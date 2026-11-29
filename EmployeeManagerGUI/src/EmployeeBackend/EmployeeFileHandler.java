@@ -36,6 +36,8 @@ public class EmployeeFileHandler {
     
     public static void loadFile() {
         String line;
+        EmployeeManager.clearAll();
+        FinalID = 0;
         try {
             BufferedReader freader = new BufferedReader(new FileReader(FILE_NAME));
             
@@ -68,6 +70,9 @@ public class EmployeeFileHandler {
         String empPos = splitDetails[7];
         
         Department empDep = DepartmentManager.getDepartmentById(empDepID);
+        if (empDep == null) {
+            empDep = DepartmentManager.getDepartmentByName(empDepName);
+        }
         
         double FullBasicSalary;
         double FullMonthlyBonus;
