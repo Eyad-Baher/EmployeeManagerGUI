@@ -4,7 +4,6 @@
  */
 package LoginFrontend;
 
-
 import LoginBackend.Admin;
 import static LoginBackend.AdminFileHandler.loadFile;
 import static LoginBackend.AdminManager.admins;
@@ -15,7 +14,7 @@ import javax.swing.JOptionPane;
  * @author Lina Islam
  */
 public class LoginScreen extends javax.swing.JFrame {
-    
+
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(LoginScreen.class.getName());
 
     /**
@@ -131,43 +130,43 @@ public class LoginScreen extends javax.swing.JFrame {
     }//GEN-LAST:event_usernameTextActionPerformed
 
     private void loginButtonActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_loginButtonActionPerformed
-       loadFile();
-       String username = usernameText.getText();
-       String password = new String(passwordText.getPassword());
-       if(username.isEmpty()&&password.isEmpty()){
-           JOptionPane.showMessageDialog(this, "Please enter username and password.");
-           return;
-       }
-       if(username.isEmpty()){
-           JOptionPane.showMessageDialog(this, "Please enter username.");
-           return;
-       }
-       if (password.isEmpty()){
-           JOptionPane.showMessageDialog(this, "Please enter password.");
-           return;
-       }
-       boolean found = false;
-       for (Admin admin : admins){
-          if( username.equals(admin.getAdminName()) && password.equals(admin.getPassword())){
-              found = true;
-              break;
-          }
-       }
-       if(found){
-           HomeScreen h = new HomeScreen();
-           Admin.setAdminNameCorrect(username);
-           Admin.setAdminPasswordCorrect(password);
-           this.dispose();
-           h.setVisible(true);
-       }
-       else
-          JOptionPane.showMessageDialog(this, "Incorrect username or password."); 
-           
-       
+        loadFile();
+        String username = usernameText.getText();
+        String password = new String(passwordText.getPassword());
+        if (username.isEmpty() && password.isEmpty()) {
+            JOptionPane.showMessageDialog(this, "Please enter username and password.");
+            return;
+        }
+        if (username.isEmpty()) {
+            JOptionPane.showMessageDialog(this, "Please enter username.");
+            return;
+        }
+        if (password.isEmpty()) {
+            JOptionPane.showMessageDialog(this, "Please enter password.");
+            return;
+        }
+        boolean found = false;
+        for (Admin admin : admins) {
+            if (username.equals(admin.getAdminName()) && password.equals(admin.getPassword())) {
+                found = true;
+                break;
+            }
+        }
+        if (found) {
+            Admin.setAdminNameCorrect(username);
+            Admin.setAdminPasswordCorrect(password);
+            HomeScreen h = new HomeScreen();
+            this.dispose();
+            h.setVisible(true);
+        } else {
+            JOptionPane.showMessageDialog(this, "Incorrect username or password.");
+        }
+
+
     }//GEN-LAST:event_loginButtonActionPerformed
 
     private void exitButtonActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_exitButtonActionPerformed
-    System.exit(0);
+        System.exit(0);
     }//GEN-LAST:event_exitButtonActionPerformed
 
     private void passwordTextActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_passwordTextActionPerformed
@@ -177,7 +176,6 @@ public class LoginScreen extends javax.swing.JFrame {
     /**
      * @param args the command line arguments
      */
-   
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
     private javax.swing.JButton exitButton;

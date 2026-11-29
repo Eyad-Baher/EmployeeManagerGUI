@@ -7,6 +7,7 @@ package EmployeeFrontend;
 import DepartmentBackend.Department;
 import DepartmentBackend.DepartmentManager;
 import EmployeeBackend.*;
+import LoginBackend.Admin;
 import javax.swing.JOptionPane;
 
 /**
@@ -120,6 +121,7 @@ public class ModifyEmployeeScreen extends javax.swing.JDialog {
         BackButton = new javax.swing.JButton();
         ClearButton = new javax.swing.JButton();
         departmentIDfieldmodify = new javax.swing.JLabel();
+        UserLabel = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.DISPOSE_ON_CLOSE);
 
@@ -248,6 +250,9 @@ public class ModifyEmployeeScreen extends javax.swing.JDialog {
         departmentIDfieldmodify.setFont(new java.awt.Font("Arial", 0, 16)); // NOI18N
         departmentIDfieldmodify.setForeground(new java.awt.Color(15, 26, 51));
 
+        UserLabel.setIcon(new javax.swing.ImageIcon(getClass().getResource("/LoginFrontend/UserIcon.png"))); // NOI18N
+        UserLabel.setText("User-name: "+Admin.getAdminNameCorrect());
+
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
         layout.setHorizontalGroup(
@@ -305,17 +310,22 @@ public class ModifyEmployeeScreen extends javax.swing.JDialog {
                             .addComponent(ClearButton, javax.swing.GroupLayout.PREFERRED_SIZE, 183, javax.swing.GroupLayout.PREFERRED_SIZE)))
                     .addGroup(layout.createSequentialGroup()
                         .addGap(212, 212, 212)
-                        .addComponent(modifyLabel))
-                    .addGroup(layout.createSequentialGroup()
-                        .addGap(20, 20, 20)
-                        .addComponent(BackButton, javax.swing.GroupLayout.PREFERRED_SIZE, 100, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                        .addComponent(modifyLabel)))
                 .addContainerGap(131, Short.MAX_VALUE))
+            .addGroup(layout.createSequentialGroup()
+                .addGap(20, 20, 20)
+                .addComponent(BackButton, javax.swing.GroupLayout.PREFERRED_SIZE, 100, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                .addComponent(UserLabel, javax.swing.GroupLayout.PREFERRED_SIZE, 191, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(30, 30, 30))
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
             .addGroup(javax.swing.GroupLayout.Alignment.LEADING, layout.createSequentialGroup()
                 .addContainerGap()
-                .addComponent(BackButton, javax.swing.GroupLayout.PREFERRED_SIZE, 32, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(BackButton, javax.swing.GroupLayout.PREFERRED_SIZE, 32, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(UserLabel, javax.swing.GroupLayout.PREFERRED_SIZE, 28, javax.swing.GroupLayout.PREFERRED_SIZE))
                 .addGap(18, 18, 18)
                 .addComponent(modifyLabel)
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
@@ -697,6 +707,7 @@ public class ModifyEmployeeScreen extends javax.swing.JDialog {
     private javax.swing.JTextField HoursWorkedFieldmodify;
     private javax.swing.JLabel HoursworkedLabelmodify;
     private javax.swing.JLabel LastNameLabelmodify;
+    private javax.swing.JLabel UserLabel;
     private javax.swing.JTextField ageFieldmodify;
     private javax.swing.JLabel ageLabelmodify;
     private javax.swing.JComboBox<String> comboBoxDeppartementmodify;
