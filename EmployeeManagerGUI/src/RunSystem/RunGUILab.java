@@ -18,7 +18,7 @@ public class RunGUILab {
     public static void runGUISystem() {
         AdminFileHandler.loadFile();
         DepartmentFileHandling.readFile();
-        EmployeeFileHandler.loadFile();   // 1st: fill the list from EmployeeDetails.csv
+        EmployeeFileHandler.loadFile();   
         LoginScreen logScreen = new LoginScreen();
         logScreen.setVisible(true);
     }

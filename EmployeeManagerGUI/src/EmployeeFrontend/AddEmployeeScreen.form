@@ -55,23 +55,25 @@
                           </Group>
                           <Group type="102" alignment="1" attributes="0">
                               <Group type="103" groupAlignment="0" attributes="0">
-                                  <Group type="102" attributes="0">
-                                      <EmptySpace pref="301" max="32767" attributes="0"/>
-                                      <Group type="103" groupAlignment="1" max="-2" attributes="0">
-                                          <Component id="lastNameField" alignment="0" max="32767" attributes="0"/>
-                                          <Component id="ageField" alignment="0" max="32767" attributes="0"/>
-                                          <Component id="comboBoxDeppartement" alignment="0" pref="183" max="32767" attributes="0"/>
-                                          <Component id="positionField" alignment="0" max="32767" attributes="0"/>
-                                          <Component id="employeeTypeComboBox" alignment="0" max="32767" attributes="0"/>
-                                          <Component id="salaryField" alignment="0" max="32767" attributes="0"/>
-                                          <Component id="HoursWorkedField" alignment="0" max="32767" attributes="0"/>
-                                          <Component id="firstNameField" alignment="0" max="32767" attributes="0"/>
-                                      </Group>
-                                      <EmptySpace min="-2" pref="38" max="-2" attributes="0"/>
-                                  </Group>
                                   <Group type="102" alignment="0" attributes="0">
                                       <EmptySpace min="-2" pref="51" max="-2" attributes="0"/>
                                       <Component id="CreateButton1" min="-2" pref="138" max="-2" attributes="0"/>
+                                  </Group>
+                                  <Group type="102" alignment="1" attributes="0">
+                                      <EmptySpace pref="301" max="32767" attributes="0"/>
+                                      <Group type="103" groupAlignment="1" attributes="0">
+                                          <Component id="firstNameField" min="-2" pref="183" max="-2" attributes="0"/>
+                                          <Group type="103" groupAlignment="1" max="-2" attributes="0">
+                                              <Component id="lastNameField" alignment="0" max="32767" attributes="0"/>
+                                              <Component id="ageField" alignment="0" max="32767" attributes="0"/>
+                                              <Component id="comboBoxDeppartement" alignment="0" pref="183" max="32767" attributes="0"/>
+                                              <Component id="positionField" alignment="0" max="32767" attributes="0"/>
+                                              <Component id="employeeTypeComboBox" alignment="0" max="32767" attributes="0"/>
+                                              <Component id="salaryField" alignment="0" max="32767" attributes="0"/>
+                                              <Component id="HoursWorkedField" alignment="0" max="32767" attributes="0"/>
+                                          </Group>
+                                      </Group>
+                                      <EmptySpace min="-2" pref="38" max="-2" attributes="0"/>
                                   </Group>
                               </Group>
                               <Group type="103" groupAlignment="0" attributes="0">

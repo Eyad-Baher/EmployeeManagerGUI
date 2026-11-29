@@ -43,7 +43,7 @@ public class DepartmentManager {
         return depList;
     }
     
-    //mariam's addDepartment:
+    
     public static boolean addDepartment(String name)
     {
         if(name==null || name.trim().equals(""))
@@ -64,7 +64,7 @@ public class DepartmentManager {
     }
     
     
-    //mariam's loadDepartment:
+    
     public static void loadDepartment(String name, int id){
         
         if(name==null || name.trim().equals(""))
@@ -103,7 +103,7 @@ public class DepartmentManager {
     }
     
     
-    //mariam's getDepEmps:
+    
     public static ArrayList<Employee> getDepEmps(Department dep)
     {
         ArrayList<Employee> depEmps = new ArrayList();

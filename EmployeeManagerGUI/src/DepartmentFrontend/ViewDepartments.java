@@ -29,8 +29,8 @@ public class ViewDepartments extends javax.swing.JFrame {
     public ViewDepartments() {
         initComponents();
         getContentPane().setBackground(new java.awt.Color(207, 216, 255));
-        fillTable();                      // loads the departments first
-        EmployeeFileHandler.loadFile();   // so employees can be matched to them
+        fillTable();                      
+        EmployeeFileHandler.loadFile();   
         departmentsTable.setSelectionMode(ListSelectionModel.SINGLE_SELECTION);
     }
     

@@ -36,7 +36,6 @@ public class ViewEmployeesScreen extends javax.swing.JFrame {
         m = (DefaultTableModel) employeesTable.getModel();
         sorter = new TableRowSorter<>(m);
         employeesTable.setRowSorter(sorter);
-        
 
         fillTable();
 
@@ -230,19 +229,18 @@ public class ViewEmployeesScreen extends javax.swing.JFrame {
 
         String text = SearchIDField.getText().trim();
 
-    if (text.isEmpty()) {
-        sorter.setRowFilter(null);          
-        return;
-    }
+        if (text.isEmpty()) {
+            sorter.setRowFilter(null);
+            return;
+        }
 
-    sorter.setRowFilter(
-            javax.swing.RowFilter.regexFilter("(?i)" + java.util.regex.Pattern.quote(text)));
+        sorter.setRowFilter(
+                javax.swing.RowFilter.regexFilter("(?i)" + java.util.regex.Pattern.quote(text)));
 
-
-    if (employeesTable.getRowCount() == 0) {
-        JOptionPane.showMessageDialog(this, "No employee matches \"" + text + "\"",
-                "Search", JOptionPane.INFORMATION_MESSAGE);
-    }
+        if (employeesTable.getRowCount() == 0) {
+            JOptionPane.showMessageDialog(this, "No employee matches \"" + text + "\"",
+                    "Search", JOptionPane.INFORMATION_MESSAGE);
+        }
     }//GEN-LAST:event_SearchIDFieldActionPerformed
 
     private void showAllButtonActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_showAllButtonActionPerformed
@@ -280,7 +278,7 @@ public class ViewEmployeesScreen extends javax.swing.JFrame {
             return;
         }
 
-        ModifyEmployeeScreen modScreen = new ModifyEmployeeScreen(this, true,empSelected);
+        ModifyEmployeeScreen modScreen = new ModifyEmployeeScreen(this, true, empSelected);
         modScreen.setVisible(true);
         fillTable();
 
@@ -290,9 +288,8 @@ public class ViewEmployeesScreen extends javax.swing.JFrame {
         // TODO add your handling code here:
 
         Employee empDel = getSelectedEmployee();
-        
-        if(empDel == null)
-        {
+
+        if (empDel == null) {
             JOptionPane.showMessageDialog(null, "No Employee Selected", "No selection", JOptionPane.WARNING_MESSAGE);
             return;
         }
@@ -300,7 +297,7 @@ public class ViewEmployeesScreen extends javax.swing.JFrame {
         int choice = JOptionPane.showConfirmDialog(null,
                 "Are you sure  you want to delete " + empDel.getEmployeeID() + " " + empDel.getFirstName()
                 + " " + empDel.getLastName(),
-                 "Delete", JOptionPane.YES_NO_OPTION,JOptionPane.WARNING_MESSAGE);
+                "Delete", JOptionPane.YES_NO_OPTION, JOptionPane.WARNING_MESSAGE);
 
         if (choice != JOptionPane.YES_OPTION) {
             JOptionPane.showMessageDialog(null, "Delete unsuccessful", "Failed to delete", JOptionPane.OK_OPTION);
@@ -324,27 +321,7 @@ public class ViewEmployeesScreen extends javax.swing.JFrame {
     /**
      * @param args the command line arguments
      */
-    public static void main(String args[]) {
-        /* Set the Nimbus look and feel */
-        //<editor-fold defaultstate="collapsed" desc=" Look and feel setting code (optional) ">
-        /* If Nimbus (introduced in Java SE 6) is not available, stay with the default look and feel.
-         * For details see http://download.oracle.com/javase/tutorial/uiswing/lookandfeel/plaf.html 
-         */
-        try {
-            for (javax.swing.UIManager.LookAndFeelInfo info : javax.swing.UIManager.getInstalledLookAndFeels()) {
-                if ("Nimbus".equals(info.getName())) {
-                    javax.swing.UIManager.setLookAndFeel(info.getClassName());
-                    break;
-                }
-            }
-        } catch (ReflectiveOperationException | javax.swing.UnsupportedLookAndFeelException ex) {
-            logger.log(java.util.logging.Level.SEVERE, null, ex);
-        }
-        //</editor-fold>
 
-        /* Create and display the form */
-        java.awt.EventQueue.invokeLater(() -> new ViewEmployeesScreen().setVisible(true));
-    }
 
     private Employee getSelectedEmployee() {
         int viewRow = employeesTable.getSelectedRow();
